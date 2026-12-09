@@ -1,0 +1,59 @@
+MESSAGE 1
+
+-Tool used: ChatGPT
+
+-Original prompt: write me an email for my boss
+
+-Result:
+The AI asked me to clarify the purpose of the email and suggested examples such as requesting a day off explaining a problem or asking for a meeting
+
+-Improved prompt: I am a project manager at Lumio
+My manager is Marek
+Our company is moving its headquarters
+to Magrathea in five weeks
+Write a professional email to Marek
+asking about the relocation date
+what employees need to prepare
+and which expenses the company will cover
+Use a polite and professional tone.
+
+-Result:Dear Marek,
+
+I hope you are doing well.
+
+As Lumio is planning to relocate its headquarters to Magrathea in five weeks, I would appreciate it if you could provide some additional information regarding the upcoming move.
+
+In particular, I would like to clarify the following points:
+
+1. Relocation Date: Do we have a confirmed date for the move?
+2. Employee Preparation: What should employees prepare or complete before the relocation?
+3. Covered Expenses: Which relocation-related expenses will the company cover, such as transportation, packing, or accommodation costs?
+
+Having this information in advance will help us plan accordingly and ensure a smooth transition for everyone.
+
+Thank you for your time and assistance. I look forward to your response.
+
+Best regards,
+
+Project Manager  
+Lumio
+
+-What made the difference: The original prompt was unclear because it did not explain what I wanted, my role in the company, or the purpose of the email. The improved prompt included my job title, my manager's name, specific details about the relocation, the exact questions I needed answered, and the professional writing style I wanted.
+
+
+MESSAGE 2
+- Tool used: Chatgpt
+- Original prompt: dinner idea 
+- Result: He asked if I wanted a more detailed answer. I told him to just answer without any extra follow-up questions, and he gave me a chicken and mushroom pasta recipe.
+- Improved prompt: Suggest a quick and easy dinner for my family of four, including two children. We are moving to a new place and are busy packing and unpacking, so I need a meal that is simple to prepare and takes little time.
+- Result: He gave me a chicken and veggie recipe along with time-saving cooking tips, plus an extra kid-friendly idea
+- What made the difference: The original prompt gave a general dinner suggestion, while the improved prompt provided more context about my family and our busy situation. This helped the AI suggest a meal that was more suitable for us, along with time-saving cooking tips and a kid-friendly idea.
+
+
+MESSAGE 3
+- Tool used: Chatgpt
+- Original prompt: explain pensions
+- Result: It defined a pension as financial income a person receives after retirement, explained how it works, gave its types, then a simple example, and then gave a summary.
+- Improved prompt: My 9-year-old child is asking me why their grandmother doesn't work anymore. Explain the concept of retirement and pensions in a simple way that a 9-year-old can understand.
+- Result: It gave me an answer with a story and a simple example, noting that now it's Grandma's turn to sit back and enjoy time with her grandkids and family, and ending with a question for the child: Do you think Grandma deserves to rest after all those years of working?
+- What made the difference: The original prompt asked for a general explanation of pensions, while the improved prompt provided the child's age and situation. This made the explanation more suitable for a child by using a simple story, an easy example, and a friendly tone.
