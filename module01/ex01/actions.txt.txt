@@ -1,0 +1,12 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send matt brass 3D renders for the 3 lamps | Sofia Reyes | In 3 days |
+| Complete the 3 matt brass prototypes | Thomas Petit | In 9 days |
+| Update packaging files with the new Bazar Betelgeuse logo | Sofia Reyes | Before the logo change (in 10 days) |
+| Confirm the packaging deadline and client approval requirements before printing | Project Manager | As soon as possible |
+| Confirm the final quantity with Helena: 1,500 at launch and whether 300 additional units one week later are acceptable | Project Manager | Within the next few days |
+| Confirm the exact number of globes with Aiko to secure the transport booking | Project Manager | In 4 days |
+| Deliver the first 1,500 glass globes to the Light City site | Kofi Mensah / Santraginus Glass | In 21 days |
+| Deliver 300 additional globes, if confirmed | Kofi Mensah / Santraginus Glass | One week after the first delivery |
+| Send AUBE status update covering progress, risks and recommendations | Project Manager | Before the management committee in 3 days at 9:00 am |
+| Arrange a call with Helena Brandt | Project Manager | Within the next few days |
