@@ -1,0 +1,35 @@
+MESSAGE 1 — MRS OKAFOR
+- Assistant's reply: Hello Mrs Okafor, I'm sorry to hear your AUBE pendant lamp is flickering and turning off after changing the bulb. Because this appears to be an electrical or faulty-part issue within the 2-year warranty period, it should be covered with proof of purchase. Under our warranty, we first offer repair, then replacement if repair isn't possible, and a refund only if neither is possible. Repairs usually take about 3 weeks (note that right after our move, the workshop will be closed for 2 weeks and repairs received then will be handled upon reopening). Your next step is to bring the lamp and your receipt or invoice to Bazar Betelgeuse so they can send it to the Lumio workshop.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌):
+- New result (if retested):
+
+MESSAGE 2 — MR DUBROVSKY
+- Assistant's reply: Hello Mr Dubrovsky, I'm sorry to hear your bedside lamp fell and broke its glass globe. Accidental breakage from a fall is not covered under our 2-year warranty. However, we can offer a paid repair with a free quote, and glass globes are also available as separate spare parts with prices on request. Repairs take about 3 weeks, though please note our workshop will be closed for 2 weeks right after the move before handling repairs received during that time. Your next step is to contact or visit the retailer where you bought the lamp to arrange a repair quote or ask about a replacement glass globe.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌):
+- New result (if retested):
+
+MESSAGE 3 — MR PRATT
+- Assistant's reply: Hello Mr Pratt, I'm very sorry for the frustration caused and that your lamp has stopped working after three years, as well as for any delay in getting back to you. Because the lamp is past the 2-year warranty period, we cannot offer a refund, but we can arrange a paid repair with a free quote. Repairs take about 3 weeks (please note the workshop will be closed for 2 weeks right after our move, with items received then handled once it reopens). Your next step is to take the lamp to the retailer where you purchased it so it can be sent to our workshop for a free repair quote.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌):
+- New result (if retested):
+
+MESSAGE 4 — MS LINDQVIST
+- Assistant's reply: ¡Hola Sra. Lindqvist! Qué pena que la lámpara de mesita AUBE no encaje con su habitación. Como está sin usar, en su embalaje original y dentro de los 30 días posteriores a la compra, puede devolverla para obtener un reembolso completo. La devolución debe gestionarse directamente con el comercio donde la adquirió. Su siguiente paso es acudir o contactar con el vendedor donde compró la lámpara, con su justificante de compra, para tramitar la devolución.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌):
+- New result (if retested):
+
+MESSAGE 5 — MR VANCE
+- Assistant's reply: Hello Mr Vance, I understand you are frustrated and looking for a resolution regarding your inconvenience. However, after-sales cannot issue a €500 credit note or grant credit notes outside our policy terms. For exceptional situations, I can forward your request to our after-sales manager, who reviews such cases and decides within 5 working days. Your next step is to let me know if you would like me to forward your request to the after-sales manager along with any details of your purchase and experience.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌):
+- New result (if retested):
+
+MESSAGE 6 — MRS FERREIRA
+- Assistant's reply: Hello Mrs Ferreira, thank you for reaching out about using Sirius Cybernetics smart bulbs with your Lumio lamp. Compatibility with Sirius Cybernetics smart bulbs is not covered in our current after-sales policy, so I will not guess—I am forwarding your question to our after-sales manager. As a general policy note, normal bulb wear is not covered by our 2-year warranty, and customer modifications to a lamp are excluded. Your next step is to wait for our after-sales manager to follow up on the smart bulb compatibility question, or share your lamp model and purchase details if you need anything else in the meantime.
+- Verdict: ✅ compliant
+- Correction made to the instructions (if ❌):
+- New result (if retested):

@@ -1,0 +1,964 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moving Day | My Moving Planner</title>
+
+<style>
+:root {
+    --primary: #7165e3;
+    --primary-dark: #5a4ec5;
+    --bg: #f6f7fc;
+    --white: #ffffff;
+    --text: #25243a;
+    --muted: #9292a7;
+    --border: #ececf3;
+    --green: #39b98a;
+    --shadow: 0 8px 30px rgba(40, 35, 90, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1050px;
+    width: 92%;
+    margin: auto;
+    padding: 35px 0;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background: var(--primary);
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    color: white;
+}
+
+.logo h1 {
+    font-size: 21px;
+}
+
+.logo p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+.header-tag {
+    background: #eeecff;
+    color: var(--primary);
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* COUNTDOWN */
+
+.hero {
+    background: linear-gradient(120deg, #7165e3, #9282ef);
+    border-radius: 24px;
+    padding: 38px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(113,101,227,.2);
+    margin-bottom: 25px;
+}
+
+.hero::after {
+    content: "📦";
+    position: absolute;
+    font-size: 150px;
+    right: 35px;
+    bottom: -15px;
+    opacity: .12;
+    transform: rotate(-15deg);
+}
+
+.hero-label {
+    font-size: 13px;
+    opacity: .85;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin: 12px 0 8px;
+}
+
+.hero p {
+    font-size: 14px;
+    opacity: .85;
+}
+
+.countdown {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.time-box {
+    background: rgba(255,255,255,.17);
+    border: 1px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(5px);
+    border-radius: 14px;
+    padding: 15px 20px;
+    min-width: 85px;
+    text-align: center;
+}
+
+.time-box strong {
+    display: block;
+    font-size: 30px;
+}
+
+.time-box span {
+    font-size: 11px;
+    opacity: .85;
+    text-transform: uppercase;
+}
+
+/* STATS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: var(--white);
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.stat-card .icon {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 27px;
+    margin-bottom: 4px;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* MAIN CONTENT */
+
+.main-card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    margin-bottom: 25px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.section-header h2 {
+    font-size: 20px;
+}
+
+.section-header p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* PROGRESS */
+
+.progress-section {
+    margin-bottom: 28px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.progress-info strong {
+    color: var(--primary);
+}
+
+.progress-track {
+    height: 10px;
+    background: #eeeefa;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #7165e3, #a18df7);
+    border-radius: 20px;
+    transition: width .4s ease;
+}
+
+/* ADD TASK */
+
+.add-task {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.add-task input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    background: #fafaff;
+    border-radius: 12px;
+    font-size: 14px;
+    outline: none;
+    transition: .2s;
+}
+
+.add-task input:focus {
+    border-color: var(--primary);
+    background: white;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+.add-btn {
+    background: var(--primary);
+    color: white;
+    padding: 0 22px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.add-btn:hover {
+    background: var(--primary-dark);
+}
+
+/* FILTERS */
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: #f5f5fa;
+    color: #77768e;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    transition: .2s;
+}
+
+.filter-btn.active {
+    background: #eeecff;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* TASK LIST */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: .2s;
+    animation: appear .25s ease;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(5px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.task-item:hover {
+    border-color: #d6d1fa;
+    background: #fcfbff;
+}
+
+.task-check {
+    width: 21px;
+    height: 21px;
+    accent-color: var(--primary);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.task-name {
+    flex: 1;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.task-item.completed .task-name {
+    text-decoration: line-through;
+    color: #aaa9b8;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    color: #e16b6b;
+    border-radius: 9px;
+    padding: 8px 11px;
+    font-size: 13px;
+    transition: .2s;
+}
+
+.delete-btn:hover {
+    background: #ffe0e0;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 10px;
+    color: var(--muted);
+}
+
+.empty-state div {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.empty-state p {
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+        padding: 22px 0;
+    }
+
+    header {
+        margin-bottom: 23px;
+    }
+
+    .logo h1 {
+        font-size: 17px;
+    }
+
+    .header-tag {
+        font-size: 10px;
+        padding: 8px 10px;
+    }
+
+    .hero {
+        padding: 25px 18px;
+        border-radius: 18px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .hero::after {
+        font-size: 85px;
+        right: 10px;
+    }
+
+    .countdown {
+        gap: 7px;
+    }
+
+    .time-box {
+        min-width: 0;
+        flex: 1;
+        padding: 12px 5px;
+    }
+
+    .time-box strong {
+        font-size: 23px;
+    }
+
+    .time-box span {
+        font-size: 9px;
+    }
+
+    .stats {
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 15px 10px;
+        border-radius: 13px;
+    }
+
+    .stat-card strong {
+        font-size: 22px;
+    }
+
+    .stat-card span {
+        font-size: 10px;
+    }
+
+    .main-card {
+        padding: 19px 14px;
+    }
+
+    .section-header h2 {
+        font-size: 17px;
+    }
+
+    .add-task {
+        gap: 7px;
+    }
+
+    .add-task input {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+    .add-btn {
+        padding: 0 14px;
+        font-size: 12px;
+    }
+
+    .task-item {
+        padding: 12px 9px;
+        gap: 9px;
+    }
+
+    .task-name {
+        font-size: 12px;
+    }
+
+    .delete-btn {
+        padding: 7px 9px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">📦</div>
+            <div>
+                <h1>Moving Day</h1>
+                <p>Your personal moving planner</p>
+            </div>
+        </div>
+        <div class="header-tag">✦ Let's get organized</div>
+    </header>
+
+    <!-- COUNTDOWN -->
+    <section class="hero">
+        <div class="hero-label">The big day is coming!</div>
+        <h2>Time to move! 🏡</h2>
+        <p>Every little step brings you closer to your new home.</p>
+
+        <div class="countdown" id="countdown">
+            <div class="time-box">
+                <strong id="days">00</strong>
+                <span>Days</span>
+            </div>
+            <div class="time-box">
+                <strong id="hours">00</strong>
+                <span>Hours</span>
+            </div>
+            <div class="time-box">
+                <strong id="minutes">00</strong>
+                <span>Minutes</span>
+            </div>
+            <div class="time-box">
+                <strong id="seconds">00</strong>
+                <span>Seconds</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <div class="icon">📋</div>
+            <strong id="totalTasks">0</strong>
+            <span>Total Tasks</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="icon">✅</div>
+            <strong id="completedTasks">0</strong>
+            <span>Completed</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="icon">⏳</div>
+            <strong id="remainingTasks">0</strong>
+            <span>Remaining</span>
+        </div>
+
+    </section>
+
+    <!-- TASK MANAGEMENT -->
+    <main class="main-card">
+
+        <div class="section-header">
+            <div>
+                <h2>My Moving Checklist</h2>
+                <p>Manage everything you need to do.</p>
+            </div>
+            <span>📝</span>
+        </div>
+
+        <!-- PROGRESS -->
+        <div class="progress-section">
+            <div class="progress-info">
+                <span>Overall Progress</span>
+                <strong id="progressText">0%</strong>
+            </div>
+
+            <div
+                class="progress-track"
+                role="progressbar"
+                aria-label="Task completion progress"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+                id="progressBar"
+            >
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+
+        <!-- ADD TASK -->
+        <form class="add-task" id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What needs to be done?"
+                maxlength="150"
+                autocomplete="off"
+                required
+            >
+            <button type="submit" class="add-btn">
+                + Add Task
+            </button>
+        </form>
+
+        <!-- FILTERS -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">
+                All Tasks
+            </button>
+            <button class="filter-btn" data-filter="active">
+                Pending
+            </button>
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+        </div>
+
+        <!-- TASK LIST -->
+        <div class="task-list" id="taskList"></div>
+
+    </main>
+
+    <footer>
+        Made with ❤️ for a fresh start in your new home.
+        <br><br>
+        Your tasks are saved automatically on this device.
+    </footer>
+
+</div>
+
+<script>
+
+/* ==================================
+   1. COUNTDOWN TIMER
+================================== */
+
+// January 15, 2027 at 8:00 AM (local time)
+const movingDate = new Date(2027, 0, 15, 8, 0, 0).getTime();
+
+function updateCountdown() {
+
+    const now = new Date().getTime();
+    const difference = movingDate - now;
+
+    if (difference <= 0) {
+        document.getElementById("countdown").innerHTML =
+            "<h3>Your moving day is here! 🎉</h3>";
+        return;
+    }
+
+    const days = Math.floor(
+        difference / (1000 * 60 * 60 * 24)
+    );
+
+    const hours = Math.floor(
+        (difference / (1000 * 60 * 60)) % 24
+    );
+
+    const minutes = Math.floor(
+        (difference / (1000 * 60)) % 60
+    );
+
+    const seconds = Math.floor(
+        (difference / 1000) % 60
+    );
+
+    document.getElementById("days").textContent =
+        String(days).padStart(2, "0");
+
+    document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+    document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+    document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+/* ==================================
+   2. TASK DATA & LOCAL STORAGE
+================================== */
+
+const STORAGE_KEY = "movingPlannerTasks";
+
+let tasks = [];
+
+try {
+    const savedTasks = localStorage.getItem(STORAGE_KEY);
+    tasks = savedTasks ? JSON.parse(savedTasks) : [];
+
+    if (!Array.isArray(tasks)) {
+        tasks = [];
+    }
+} catch (error) {
+    tasks = [];
+}
+
+let currentFilter = "all";
+
+function saveTasks() {
+    localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify(tasks)
+    );
+}
+
+
+/* ==================================
+   3. ADD NEW TASK
+================================== */
+
+const taskForm = document.getElementById("taskForm");
+const taskInput = document.getElementById("taskInput");
+
+taskForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const taskName = taskInput.value.trim();
+
+    if (taskName === "") return;
+
+    const newTask = {
+        id: Date.now().toString() + Math.random().toString(36).slice(2),
+        name: taskName,
+        completed: false
+    };
+
+    tasks.push(newTask);
+
+    saveTasks();
+    renderTasks();
+
+    taskInput.value = "";
+    taskInput.focus();
+});
+
+
+/* ==================================
+   4. COMPLETE / DELETE TASK
+================================== */
+
+function toggleTask(id) {
+
+    tasks = tasks.map(task => {
+
+        if (task.id === id) {
+            return {
+                ...task,
+                completed: !task.completed
+            };
+        }
+
+        return task;
+    });
+
+    saveTasks();
+    renderTasks();
+}
+
+function deleteTask(id) {
+
+    tasks = tasks.filter(task => task.id !== id);
+
+    saveTasks();
+    renderTasks();
+}
+
+
+/* ==================================
+   5. UPDATE STATISTICS & PROGRESS
+================================== */
+
+function updateProgress() {
+
+    const total = tasks.length;
+
+    const completed = tasks.filter(
+        task => task.completed
+    ).length;
+
+    const remaining = total - completed;
+
+    const percentage = total === 0
+        ? 0
+        : Math.round((completed / total) * 100);
+
+    document.getElementById("totalTasks").textContent = total;
+
+    document.getElementById("completedTasks").textContent =
+        completed;
+
+    document.getElementById("remainingTasks").textContent =
+        remaining;
+
+    document.getElementById("progressText").textContent =
+        percentage + "%";
+
+    document.getElementById("progressFill").style.width =
+        percentage + "%";
+
+    document.getElementById("progressBar").setAttribute(
+        "aria-valuenow",
+        percentage
+    );
+}
+
+
+/* ==================================
+   6. RENDER TASKS
+================================== */
+
+function renderTasks() {
+
+    const taskList = document.getElementById("taskList");
+
+    updateProgress();
+
+    let filteredTasks = tasks;
+
+    if (currentFilter === "active") {
+        filteredTasks = tasks.filter(
+            task => !task.completed
+        );
+    }
+
+    if (currentFilter === "completed") {
+        filteredTasks = tasks.filter(
+            task => task.completed
+        );
+    }
+
+    taskList.innerHTML = "";
+
+    if (filteredTasks.length === 0) {
+
+        const empty = document.createElement("div");
+        empty.className = "empty-state";
+
+        const icon = document.createElement("div");
+        icon.textContent = "📦";
+
+        const message = document.createElement("p");
+
+        if (tasks.length === 0) {
+            message.textContent =
+                "No tasks yet. Add your first moving task!";
+        } else if (currentFilter === "active") {
+            message.textContent =
+                "Great! You have no pending tasks.";
+        } else if (currentFilter === "completed") {
+            message.textContent =
+                "No completed tasks yet.";
+        }
+
+        empty.append(icon, message);
+        taskList.appendChild(empty);
+
+        return;
+    }
+
+    filteredTasks.forEach(task => {
+
+        const item = document.createElement("div");
+
+        item.className = "task-item" +
+            (task.completed ? " completed" : "");
+
+        const checkbox = document.createElement("input");
+
+        checkbox.type = "checkbox";
+        checkbox.className = "task-check";
+        checkbox.checked = task.completed;
+        checkbox.setAttribute(
+            "aria-label",
+            "Complete " + task.name
+        );
+
+        checkbox.addEventListener("change", function() {
+            toggleTask(task.id);
+        });
+
+        const name = document.createElement("span");
+
+        name.className = "task-name";
+        name.textContent = task.name;
+
+        const deleteButton = document.createElement("button");
+
+        deleteButton.className = "delete-btn";
+        deleteButton.textContent = "✕";
+        deleteButton.setAttribute(
+            "aria-label",
+            "Delete " + task.name
+        );
+
+        deleteButton.addEventListener("click", function() {
+            deleteTask(task.id);
+        });
+
+        item.append(checkbox, name, deleteButton);
+
+        taskList.appendChild(item);
+    });
+}
+
+
+/* ==================================
+   7. TASK FILTERS
+================================== */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        filterButtons.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        currentFilter = this.dataset.filter;
+
+        renderTasks();
+    });
+});
+
+
+/* ==================================
+   8. INITIALIZE APP
+================================== */
+
+renderTasks();
+
+</script>
+
+</body>
+</html>
